@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Akhlima (AIHELIMAN) AIHEMAITI — Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfaf8;
+      --text: #1c1c1c;
+      --primary: #0d2c54;
+      --accent: #bfa45f;
+      --muted: #5c6975;
+    }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Cormorant Garamond", serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+    header {
+      display: grid; gap: 12px; align-items: start; padding-bottom: 24px; margin-bottom: 24px;
+      border-bottom: 1px solid rgba(12,22,54,.08);
+    }
+    .topbar { display:flex; align-items:center; justify-content: space-between; gap: 16px; }
+    .brand {
+      font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
+    }
+    .lang-toggle { display:flex; gap: 8px; align-items:center; }
+    .btn {
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      background: transparent;
+      padding: 8px 12px; border-radius: 999px; font-size: 14px; cursor: pointer;
+    }
+    .btn[aria-pressed="true"] { background: var(--primary); color: #fff; }
+    .name { font-size: clamp(28px, 5vw, 54px); line-height: 1.1; margin: 6px 0 0; color: var(--primary); }
+    .jpname { font-family: "Noto Serif JP", serif; font-weight: 500; color: var(--primary); }
+    .subtitle { color: var(--muted); font-size: 18px; }
+    .meta { display:flex; flex-wrap:wrap; gap: 14px 22px; color: var(--muted); font-size: 15px; }
+    .divider { height: 1px; background: linear-gradient(90deg, rgba(191,164,95,0.6), rgba(191,164,95,0)); margin: 28px 0; }
+    .section { margin: 28px 0 0; }
+    h2 { font-size: 28px; color: var(--primary); margin: 0 0 8px; display:flex; align-items:center; gap: 10px; }
+    h2::after { content:""; flex:1; height: 1px; background: linear-gradient(90deg, rgba(191,164,95,0.55), rgba(191,164,95,0)); }
+    .lead { font-size: 18px; color: var(--text); }
+    .card {
+      border: 1px solid rgba(12,22,54,.08); border-radius: 16px; padding: 18px 18px 14px; background: #fffefc;
+      box-shadow: 0 6px 20px rgba(13,44,84,0.04);
+    }
+    .grid { display:grid; gap: 14px; }
+    .grid.cols-2 { grid-template-columns: 1fr; }
+    @media(min-width: 880px){ .grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+    .item-title { font-weight: 600; color: var(--text); }
+    .item-sub { color: var(--muted); font-size: 15px; }
+    .pill { display:inline-block; padding: 4px 8px; border-radius: 999px; border:1px solid rgba(13,44,84,.2); color: var(--primary); font-size: 13px; margin-right: 6px; margin-top: 8px; }
+    a { color: var(--primary); text-underline-offset: 3px; }
+    .gold { color: var(--accent); }
+    .footer { margin-top: 48px; font-size: 14px; color: var(--muted); text-align:center; }
+    .lang-ja .en { display:none !important; }
+    .lang-en .ja { display:none !important; }
+    .ja, .jp { font-family: "Noto Serif JP", serif; }
+    ul.clean { list-style: none; padding: 0; margin: 0; }
+    ul.clean li { margin: 10px 0; }
+  </style>
+</head>
+<body class="lang-en">
+  <div class="container">
+    <header>
+      <div class="topbar">
+        <div class="brand">ACADEMIC ELEGANCE</div>
+        <div class="lang-toggle" role="tablist" aria-label="Language">
+          <button class="btn" id="enBtn" role="tab" aria-selected="true" aria-pressed="true">EN</button>
+          <button class="btn" id="jaBtn" role="tab" aria-selected="false" aria-pressed="false">日本語</button>
+        </div>
+      </div>
+      <div>
+        <h1 class="name en">Akhlima (AIHELIMAN) AIHEMAITI</h1>
+        <h1 class="name jp ja">アイヘリマン（アフリマ）・アイヘマイティ</h1>
+        <div class="subtitle en">Ph.D. Candidate · Area Studies (Central Asia &amp; Russia), Peking University</div>
+        <div class="subtitle ja">北京大学 博士課程（地域研究：中央アジア／ロシア）在籍</div>
+        <div class="meta">
+          <span>Haidian, Beijing</span>
+          <span>·</span>
+          <span><a href="mailto:ahlima@pku.edu.cn">ahlima@pku.edu.cn</a></span>
+          <span>·</span>
+          <span><a href="./AIHELIMAN_AIHEMAITI_CV2025.pdf" id="cvLink">Download CV (PDF)</a></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>
+        <span class="en">Research Focus</span>
+        <span class="ja">研究関心</span>
+      </h2>
+      <div class="lead card">
+        <p class="en">Identity politics and nation-building in Central Asia (esp. Kazakhstan &amp; Xinjiang), fandom economies, and media/cultural flows across East–Central Asia. Doctoral dissertation: <em>Kazakhstan’s “Q‑pop” Phenomenon under a Pluralistic Identity Framework: Formation Processes and Socio‑Cultural Dynamics</em>.</p>
+        <p class="ja">中央アジア（特にカザフスタンおよび新疆）におけるアイデンティティ政治と国家形成、ファンダム経済、東アジア—中央アジア間のメディア／文化フロー。博士論文テーマ：<em>多元的アイデンティティ枠組におけるカザフスタンの「Q‑pop」現象—形成プロセスと社会文化的ダイナミクス</em>。</p>
+        <div>
+          <span class="pill">Area Studies</span>
+          <span class="pill">Identity &amp; Nationalism</span>
+          <span class="pill">Fandom &amp; Pop Culture</span>
+          <span class="pill">Qualitative/Comparative</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Education</span>
+        <span class="ja">学歴</span>
+      </h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="item-title en">Peking University — Ph.D. in Area Studies</div>
+          <div class="item-title ja">北京大学 — 地域研究 博士課程</div>
+          <div class="item-sub">Sep 2021 – Present · GPA 3.76</div>
+          <p class="en">Institute of Area Studies (Central Asia &amp; Russia).</p>
+          <p class="ja">地域与国別研究院（中央アジア・ロシア）。</p>
+        </div>
+        <div class="card">
+          <div class="item-title en">KIMEP University — Visiting Scholar</div>
+          <div class="item-title ja">KIMEP大学 — 客員研究員</div>
+          <div class="item-sub">Jan 2025 – Present</div>
+          <p class="en">Area Studies (Central Asia &amp; Russia).</p>
+          <p class="ja">地域研究（中央アジア・ロシア）。</p>
+        </div>
+        <div class="card">
+          <div class="item-title en">University of Tokyo — Exchange (Campus Asia)</div>
+          <div class="item-title ja">東京大学 — 交換留学（CAMPUS Asia）</div>
+          <div class="item-sub">Sep 2019 – Feb 2020</div>
+          <p class="en">College of Arts &amp; Sciences.</p>
+          <p class="ja">教養学部。</p>
+        </div>
+        <div class="card">
+          <div class="item-title en">Peking University — B.A. in Accounting</div>
+          <div class="item-title ja">北京大学 — 学士（会計）</div>
+          <div class="item-sub">Sep 2016 – Jun 2021</div>
+          <p class="en">Yuanpei College &amp; Guanghua School of Management; Minor in Social Science. Honored Graduate.</p>
+          <p class="ja">元培学院／光華管理学院・社会科学副専攻。優秀卒業生。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Academic & Teaching</span>
+        <span class="ja">学術・教育経験</span>
+      </h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="item-title en">Institute of Area Studies, PKU — Ph.D. Candidate</div>
+          <div class="item-title ja">北京大学 区域研究院 — 博士課程</div>
+          <div class="item-sub">Sep 2021 – Present · Beijing</div>
+          <ul class="clean en">
+            <li>Doctoral research on Q‑pop, identity, and nationalism; qualitative comparative work.</li>
+            <li>Relevant coursework: Theory & Method of Area Studies; Ethnology & Nationalism; Qualitative Methods; Statistics & Analysis.</li>
+          </ul>
+          <ul class="clean ja">
+            <li>Q‑pop・アイデンティティ・ナショナリズムに関する博士研究。質的比較分析。</li>
+            <li>関連科目：地域研究の理論と方法、民族学とナショナリズム、質的手法、統計・分析。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="item-title en">Research Assistant — Sociology / Politics & Government</div>
+          <div class="item-title ja">研究補佐 — 社会学／政府管理学院</div>
+          <div class="item-sub">Sep 2021 – Present · Beijing</div>
+          <p class="en">Fieldwork across Xinjiang and Central Asia; data analysis in Stata/Python.</p>
+          <p class="ja">新疆・中央アジアでのフィールドワーク。Stata／Pythonによるデータ分析。</p>
+        </div>
+        <div class="card">
+          <div class="item-title en">Teaching Assistant — International Studies / Foreign Languages</div>
+          <div class="item-title ja">教育補佐 — 国際関係学院／外国語学院</div>
+          <div class="item-sub">Sep 2021 – Sep 2023 · Beijing</div>
+          <p class="en">Area Studies; Asian Studies; Academic Writing in English.</p>
+          <p class="ja">地域研究、アジア研究、英語アカデミック・ライティング。</p>
+        </div>
+        <div class="card">
+          <div class="item-title en">International Cooperation Center, NDRC — Research Assistant</div>
+          <div class="item-title ja">国家発展改革委員会 国際合作センター — 研究補佐</div>
+          <div class="item-sub">Sep 2021 – Sep 2024</div>
+          <ul class="clean en">
+            <li>Policy/industry briefs on Turkic organizations, Central Asia shifts, and China’s strategy.</li>
+            <li>Report on China–Japan animation derivatives trade (with Tencent BRI team).</li>
+          </ul>
+          <ul class="clean ja">
+            <li>テュルク系機構や中央アジア情勢と中国戦略に関する政策・産業レポート。</li>
+            <li>中日アニメーション派生商品の二国間貿易（テンセント一帯一路チーム協力）。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Working Papers &amp; In‑Progress</span>
+        <span class="ja">作業中の研究・計画中の論稿</span>
+      </h2>
+      <div class="card">
+        <ul class="clean en">
+          <li>Migration of Japanese students (with Univ. of Gothenburg) — survey of Chinese ethnic minorities in Japan; Kyushu Meiji industrial heritage field report.</li>
+          <li>Comparative study of populism and fan cultures in China/Japan/Korea; business plan for audience solutions.</li>
+          <li>Studies on religion, society, education in China–SEA exchanges; student cultural communication channels.</li>
+          <li><em>A Tale of Two “Wei”s</em>: Uyghur opinion leaders on Weibo; cross‑ethnic homosexual identity in China.</li>
+          <li>Fan Economy Index vs. bilateral relations (case: Chinese Hallyu fandom).</li>
+          <li>Nomadic aesthetics & “national cool” in Central Asia; rap culture diffusion; arts‑education policy in Kazakhstan.</li>
+          <li>“Taylor Swift Effect” in public diplomacy; fan cosmopolitanism on Douban.</li>
+        </ul>
+        <ul class="clean ja">
+          <li>日本の留学生移動（ヨーテボリ大学と協働）— 在日中国系少数民族の状況調査／九州の明治産業革命遺産フィールド報告。</li>
+          <li>中日韓のポピュリズムとファン文化の比較研究；観衆ソリューションの事業計画。</li>
+          <li>中国—東南アジア交流における宗教・社会・教育の調査；学内の文化コミュニケーション強化。</li>
+          <li><em>二つの「Wei」の物語</em>：Weibo上のウイグル系意見リーダー／中国における民族間同性愛アイデンティティ。</li>
+          <li>ファン経済指数と二国間関係（事例：華流ファンダム）。</li>
+          <li>中央アジアにおける遊牧美学と「ナショナル・クール」；ラップ文化の拡散；カザフスタンの芸術教育政策分析。</li>
+          <li>公共外交における「テイラー・スウィフト効果」；豆瓣のファン・コスモポリタニズム。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Awards &amp; Honors</span>
+        <span class="ja">受賞・表彰</span>
+      </h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="item-title en">Honored Graduate, Peking University (2021)</div>
+          <div class="item-title ja">北京大学 優秀卒業生（2021）</div>
+        </div>
+        <div class="card">
+          <div class="item-title en">Top scorer in Xinjiang Gaokao; Mingde Scholarship</div>
+          <div class="item-title ja">新疆高考 省一位・明徳奨学金</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Professional & Service</span>
+        <span class="ja">職務・社会貢献</span>
+      </h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="item-title en">Lead Volunteer & Project Manager — First‑Generation College Student Assistance</div>
+          <div class="item-title ja">第一世代大学生支援 — ボランティア・PM（リード）</div>
+          <div class="item-sub">Sep 2021 – Present · Beijing</div>
+        </div>
+        <div class="card">
+          <div class="item-title en">Cofounder — LEAP International Education Inc.</div>
+          <div class="item-title ja">LEAP International Education — 共同創業者</div>
+          <div class="item-sub">Mar 2019 – Present</div>
+          <p class="en">Recruiting, curriculum design, coordination, PR; free recorded lectures for rural middle schools.</p>
+          <p class="ja">採用・カリキュラム設計・調整・広報。農村中学向け無料講義を制作。</p>
+        </div>
+        <div class="card">
+          <div class="item-title">BDA China — HR Intern</div>
+          <div class="item-sub">Sep 2018 – Dec 2018 · Beijing</div>
+        </div>
+        <div class="card">
+          <div class="item-title">Tesla China — Part‑time Analyst</div>
+          <div class="item-sub">Sep 2017 – Nov 2017 · Beijing</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Skills &amp; Languages</span>
+        <span class="ja">スキルと言語</span>
+      </h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="item-title en">Software & Programming</div>
+          <div class="item-title ja">ソフトウェア・プログラミング</div>
+          <p>Glyphs, Prezi, Wind, Python, SQL, Stata, LaTeX</p>
+        </div>
+        <div class="card">
+          <div class="item-title en">Languages</div>
+          <div class="item-title ja">言語</div>
+          <p class="en">English (proficient), Mandarin (fluent), Uyghur &amp; Uzbek (native), Kazakh/Japanese/Korean/Russian (basic–mid).</p>
+          <p class="ja">英語（上級）、中国語（流暢）、ウイグル語・ウズベク語（母語）、カザフ語／日本語／韓国語／ロシア語（初中級）。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>
+        <span class="en">Contact</span>
+        <span class="ja">お問い合わせ</span>
+      </h2>
+      <div class="card">
+        <p class="en">For collaborations, interviews, or speaking, please email <a href="mailto:ahlima@pku.edu.cn">ahlima@pku.edu.cn</a>. Based in Beijing; currently conducting fieldwork and research related to Central Asia.</p>
+        <p class="ja">共同研究・取材・講演のご依頼は <a href="mailto:ahlima@pku.edu.cn">ahlima@pku.edu.cn</a> までご連絡ください。拠点は北京。中央アジア関連の調査・研究を実施中。</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div class="divider"></div>
+      <p>Last updated: Oct 21, 2025 · <span class="gold">Academic Elegance</span> theme · © Akhlima AIHEMAITI</p>
+    </div>
+  </div>
+
+  <script>
+    const body = document.body;
+    const enBtn = document.getElementById('enBtn');
+    const jaBtn = document.getElementById('jaBtn');
+
+    function setLang(lang){
+      body.classList.remove('lang-en','lang-ja');
+      body.classList.add(lang);
+      const enActive = lang === 'lang-en';
+      enBtn.setAttribute('aria-pressed', enActive);
+      jaBtn.setAttribute('aria-pressed', !enActive);
+      enBtn.setAttribute('aria-selected', enActive);
+      jaBtn.setAttribute('aria-selected', !enActive);
+    }
+    enBtn.addEventListener('click', () => setLang('lang-en'));
+    jaBtn.addEventListener('click', () => setLang('lang-ja'));
+  </script>
+</body>
+</html>
